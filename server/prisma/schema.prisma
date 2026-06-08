@@ -1,0 +1,135 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              Int          @id @default(autoincrement())
+  email           String       @unique
+  passwordHash    String
+  username        String       @unique
+  displayName     String?
+  bio             String?
+  avatarUrl       String?
+  isPrivate       Boolean      @default(false)
+  emailVerified   Boolean      @default(false)
+  role            String       @default("USER")
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+  posts           Post[]
+  comments        Comment[]
+  likes           Favorite[]
+  following       Follow[]     @relation("Following")
+  followers       Follow[]     @relation("Followers")
+  moderationTasks Moderation[]
+  verifyTokens    EmailVerificationToken[]
+}
+
+model Post {
+  id            Int          @id @default(autoincrement())
+  title         String
+  description   String?
+  imageUrl      String
+  imageMime     String
+  imageSize     Int
+  aiGenerated   Boolean      @default(false)
+  isPublished   Boolean      @default(true)
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  authorId      Int
+  author        User         @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  comments      Comment[]
+  favorites     Favorite[]
+  collageItems  CollageItem[]
+  moderations   Moderation[]
+  postTags      PostTag[]
+}
+
+model Comment {
+  id        Int      @id @default(autoincrement())
+  text      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  postId    Int
+  userId    Int
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Favorite {
+  userId     Int
+  postId     Int
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  post       Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@id([userId, postId])
+}
+
+model Follow {
+  followerId  Int
+  followingId Int
+  createdAt   DateTime @default(now())
+  follower    User     @relation("Followers", fields: [followerId], references: [id], onDelete: Cascade)
+  following   User     @relation("Following", fields: [followingId], references: [id], onDelete: Cascade)
+
+  @@id([followerId, followingId])
+}
+
+model CollageItem {
+  id        Int      @id @default(autoincrement())
+  postId    Int
+  src       String
+  x         Float
+  y         Float
+  width     Float
+  height    Float
+  rotation  Float
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+}
+
+model Moderation {
+  id            Int      @id @default(autoincrement())
+  postId         Int
+  moderatorId    Int?
+  status         String   @default("PENDING")
+  reason         String?
+  automatedFlags String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  post           Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  moderator      User?    @relation(fields: [moderatorId], references: [id], onDelete: SetNull)
+}
+
+model Hashtag {
+  id       Int       @id @default(autoincrement())
+  name     String    @unique
+  postTags PostTag[]
+}
+
+model PostTag {
+  postId    Int
+  hashtagId Int
+  post      Post    @relation(fields: [postId], references: [id], onDelete: Cascade)
+  hashtag   Hashtag @relation(fields: [hashtagId], references: [id], onDelete: Cascade)
+
+  @@id([postId, hashtagId])
+}
+
+model EmailVerificationToken {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

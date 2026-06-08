@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#f1f8e9"/><circle cx="720" cy="210" r="230" fill="#bbf7d0"/><circle cx="170" cy="960" r="260" fill="#14532d" opacity=".88"/>
+  <g fill="none" stroke="#166534" stroke-width="18" stroke-linecap="round"><path d="M450 980C405 730 445 520 565 290"/><path d="M470 760c-120-90-210-90-315-10"/><path d="M505 620c115-100 210-122 310-62"/><path d="M535 485c-95-62-160-48-250 35"/></g>
+  <g fill="#22c55e" opacity=".88"><ellipse cx="185" cy="746" rx="95" ry="42" transform="rotate(-24 185 746)"/><ellipse cx="728" cy="556" rx="105" ry="44" transform="rotate(20 728 556)"/><ellipse cx="305" cy="516" rx="82" ry="38" transform="rotate(-28 305 516)"/></g>
+  <text x="80" y="140" fill="#052e16" font-family="Arial" font-size="58" font-weight="700">Ботанический мудборд</text><text x="84" y="200" fill="#166534" font-family="Arial" font-size="28">природные оттенки и фактуры</text>
+</svg>

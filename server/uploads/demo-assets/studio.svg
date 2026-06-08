@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#111827"/><rect x="105" y="150" width="690" height="900" rx="52" fill="#1f2937"/><circle cx="620" cy="360" r="220" fill="#fb923c" opacity=".78"/><circle cx="315" cy="690" r="245" fill="#fde68a" opacity=".92"/>
+  <rect x="205" y="250" width="260" height="360" rx="24" fill="#f8fafc" opacity=".23"/><rect x="480" y="640" width="220" height="300" rx="24" fill="#f97316" opacity=".55"/>
+  <text x="130" y="1085" fill="#fff" font-family="Arial" font-size="58" font-weight="700">Студийный свет</text><text x="132" y="1142" fill="#fed7aa" font-family="Arial" font-size="28">теплый акцент и контраст</text>
+</svg>

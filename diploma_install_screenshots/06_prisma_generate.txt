@@ -1,0 +1,17 @@
+﻿PS C:\Users\Лерочка\Desktop\дипломебаный\diplomik> Set-Location server; npx prisma generate
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma\schema.prisma
+powershell : Error: 
+At line:2 char:341
++ ... ; $result = powershell -NoProfile -ExecutionPolicy Bypass -Command $s ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+EPERM: operation not permitted, rename 'C:\Users\Лерочка\Desktop\дипломебаный\diplomik\server\node_modules\.prisma\clie
+nt\query_engine-windows.dll.node.tmp22980' -> 'C:\Users\Лерочка\Desktop\дипломебаный\diplomik\server\node_modules\.pris
+ma\client\query_engine-windows.dll.node'
+
+
+

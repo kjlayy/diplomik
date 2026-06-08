@@ -1,0 +1,6 @@
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjgsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzgwODc1NTM4LCJleHAiOjE3ODE0ODAzMzh9.3452JWYO1qx5zti65inzF7r-d0yVdMBQSq91j9go2i0",
+  "email": "control1780875537821@example.com",
+  "username": "control1780875537821",
+  "postId": 10
+}

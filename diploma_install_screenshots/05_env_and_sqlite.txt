@@ -1,0 +1,26 @@
+﻿PS C:\Users\Лерочка\Desktop\дипломебаный\diplomik> Get-Content server\.env | Select-String "DATABASE_URL|PORT|CLIENT_URL|API_BASE_URL"; Get-Content server\prisma\schema.prisma | Select-String "provider|url"
+
+powershell : PORT : The term 'PORT' is not recognized as the name of a cmdlet, function, script file, or operable progr
+am. Check the
+At line:2 char:341
++ ... ; $result = powershell -NoProfile -ExecutionPolicy Bypass -Command $s ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PORT : The term...gram. Check the:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:54
++ Get-Content server\.env | Select-String DATABASE_URL|PORT|CLIENT_URL| ...
++                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (PORT:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+url : The term 'url' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the s
+pelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:149
++ ...  Get-Content server\prisma\schema.prisma | Select-String provider|url
++                                                                       ~~~
+    + CategoryInfo          : ObjectNotFound: (url:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

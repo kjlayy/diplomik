@@ -1,0 +1,5 @@
+﻿PS C:\Users\Лерочка\Desktop\дипломебаный\diplomik> node -v; npm -v
+
+v22.19.0
+10.9.3
+

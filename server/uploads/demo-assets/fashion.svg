@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#3b0764"/><circle cx="235" cy="270" r="190" fill="#f9a8d4"/><circle cx="650" cy="820" r="280" fill="#ec4899" opacity=".9"/><path d="M180 950C285 630 365 460 460 240c150 245 235 475 300 710H180z" fill="#fdf2f8" opacity=".92"/>
+  <path d="M330 770c105 75 235 70 335-8" fill="none" stroke="#be185d" stroke-width="18" stroke-linecap="round"/><text x="92" y="1100" fill="#fff" font-family="Arial" font-size="58" font-weight="700">Фэшн-кампания</text>
+</svg>

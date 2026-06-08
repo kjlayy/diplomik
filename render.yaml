@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: collabai-api
+    env: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install && npx prisma generate
+    startCommand: npm start
+    autoDeploy: true

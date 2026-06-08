@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Лерочка\\\\Desktop\\\\диплом\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(Sort-Object FullName)",
+      "Bash(find \"C:/Users/Лерочка/Desktop/диплом\" -type f | head -150)",
+      "Read(//mnt/c/Users/Лерочка/Desktop/**)",
+      "Bash(zip -r /mnt/c/Users/Лерочка/Desktop/collabai_final.zip . --exclude '*/node_modules/*' --exclude '*/dist/*' --exclude '*/.vite/*' --exclude '*.zip' --exclude '*/.git/*' --exclude '*/uploads/*')"
+    ]
+  }
+}

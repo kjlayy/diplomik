@@ -1,0 +1,21 @@
+﻿PS C:\Users\Лерочка\Desktop\дипломебаный\diplomik> Get-ChildItem -Force | Select-Object Mode,Length,Name; Test-Path client; Test-Path server
+
+
+Mode   Length Name                             
+----   ------ ----                             
+d-----        .vite                            
+d-----        client                           
+d-----        diploma_install_screenshots      
+d-----        diploma_screenshots              
+d-----        functional_model                 
+d-----        server                           
+-a---- 4984   collabai-architecture-diagram.svg
+-a---- 358032 diagram-use-cases-collabai.png   
+-a---- 12127  diagram-use-cases-collabai.svg   
+-a---- 7200   README.md                        
+-a---- 207    render.yaml                      
+True
+True
+
+
+

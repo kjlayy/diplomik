@@ -1,0 +1,15 @@
+﻿PS C:\Users\Лерочка\Desktop\дипломебаный\diplomik> Get-ChildItem server\uploads -Force
+
+
+
+    Каталог: C:\Users\Лерочка\Desktop\дипломебаный\diplomik\server\uploads
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        04.06.2026     21:52                demo-assets                                                          
+-a----        04.06.2026     21:52           7648 1778874607951-a7luevouqf8-Ð¡Ð½Ð¸Ð¼Ð¾Ðº_ÑÐºÑÐ°Ð½Ð°_2025-06-01_122807
+                                                  .png                                                                 
+
+
+

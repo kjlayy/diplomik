@@ -1,0 +1,19 @@
+
+> server@1.0.0 start
+> node src/index.js
+
+◇ injected env (8) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Demo content is ready
+✅ Collabai API → http://localhost:4000
+
+============================================================
+[EMAIL DEV] To: control1780875416019@example.com
+Subject: Подтвердите email — Collabai
+============================================================
+
+
+============================================================
+[EMAIL DEV] To: control1780875537821@example.com
+Subject: Подтвердите email — Collabai
+============================================================
+

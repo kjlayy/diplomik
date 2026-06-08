@@ -1,0 +1,10 @@
+﻿PS C:\Users\Лерочка\Desktop\дипломебаный\diplomik> Get-Content diploma_install_screenshots\server-run.log
+
+
+> server@1.0.0 start
+> node src/index.js
+
+в—‡ injected env (8) from .env // tip: в—€ encrypted .env [www.dotenvx.com]
+Demo content is ready
+вњ… Collabai API в†’ http://localhost:4000
+

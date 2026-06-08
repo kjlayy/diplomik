@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#fafaf9"/><rect x="80" y="120" width="740" height="920" rx="60" fill="#e7e5e4"/><path d="M260 365c80-110 280-118 370 0 85 112 50 350-45 430-105 90-280 75-365-20-88-98-44-300 40-410z" fill="#a8a29e"/>
+  <path d="M300 420c90-58 205-55 280 8" fill="none" stroke="#fef3c7" stroke-width="20" stroke-linecap="round"/><path d="M238 785c150 75 310 76 455-10" fill="none" stroke="#f43f5e" stroke-width="16" stroke-linecap="round" opacity=".72"/>
+  <text x="105" y="1110" fill="#292524" font-family="Arial" font-size="54" font-weight="700">Керамические фактуры</text>
+</svg>
